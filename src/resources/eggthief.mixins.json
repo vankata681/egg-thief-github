@@ -1,0 +1,1 @@
+{"required": true, "package": "eggthief.mixin", "compatibilityLevel": "JAVA_25", "mixins": ["BeeMixin", "CubeMobMixin", "EnderManMixin", "SonicBoomMixin", "WitchMixin"], "injectors": {"defaultRequire": 1}}

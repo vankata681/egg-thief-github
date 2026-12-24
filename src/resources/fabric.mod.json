@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "eggthief",
+  "version": "1.2.0",
+  "name": "Egg Thief",
+  "description": "You don't steal the egg. The egg steals.",
+  "license": "MIT",
+  "icon": "assets/eggthief/icon.png",
+  "environment": "*",
+  "entrypoints": {"main": ["eggthief.EggThiefMod"], "client": ["eggthief.client.EggThiefClient"]},
+  "mixins": ["eggthief.mixins.json"],
+  "depends": {"fabricloader": ">=0.19.0", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*"}
+}
